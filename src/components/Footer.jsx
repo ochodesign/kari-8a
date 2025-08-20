@@ -6,12 +6,12 @@ const Footer = () => {
     <footer className="bg-black text-white py-12">
       <div className="max-w-6xl mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-          {/* Logo y descripción */}
+          {/* Logo y descripción igual al header */}
           <div className="md:col-span-2">
-            <h3 className="text-2xl font-bold mb-4">Karina 8a</h3>
+            <h1 className="text-3xl font-serif italic text-red-600 mb-1">Karina Ochoa</h1>
+            <p className="text-sm text-red-600 font-light tracking-wider mb-4">DISEÑO GRÁFICO · BUENOS AIRES</p>
             <p className="text-gray-400 mb-4">
-              Fotógrafa profesional especializada en capturar momentos únicos con 
-              un estilo elegante y moderno. Retratos, bodas y eventos especiales.
+              Especialista en diseño gráfico institucional, imprenta y comunicación visual. Soluciones creativas para empresas, eventos y marcas. Diseño de piezas gráficas, branding, papelería, flyers, catálogos y más.
             </p>
             <div className="flex space-x-4">
               <a href="#" className="text-gray-400 hover:text-white transition-colors">
@@ -70,7 +70,7 @@ const Footer = () => {
 
         <div className="border-t border-gray-800 mt-8 pt-8 text-center">
           <p className="text-gray-400">
-            © 2025 Karina 8a Photography. Todos los derechos reservados.
+            © 2025 Karina 8a. Todos los derechos reservados.
           </p>
         </div>
       </div>

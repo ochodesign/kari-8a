@@ -74,7 +74,7 @@ const Contacto = () => {
               <MapPin className="text-red-600" size={24} />
               <div>
                 <div className="font-medium text-white">Ubicación</div>
-                <div className="text-white/80">Ciudad de México, México</div>
+                <div className="text-white/80">Buenos Aires, Argentina</div>
               </div>
             </div>
 

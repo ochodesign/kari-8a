@@ -23,7 +23,7 @@ const Header = () => {
           {/* Logo */}
           <div className="flex-shrink-0">
             <h1 className="text-3xl font-serif italic text-black">Karina Ochoa</h1>
-            <p className="text-sm text-red-600 font-light tracking-wider">FOTOGRAFÍA · BUENOS AIRES</p>
+            <p className="text-sm text-red-600 font-light tracking-wider">BUENOS AIRES</p>
           </div>
 
           {/* Menú de escritorio */}
